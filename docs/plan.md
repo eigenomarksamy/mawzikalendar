@@ -503,7 +503,7 @@ moves this plan's tickets there, once ST3 is built.
 
 <a id="mig4"></a>
 
-### MIG4 · The backlog moves into GitHub issues · tbd
+### MIG4 · The backlog moves into GitHub issues · s
 
 - **Do:** move this plan's planning to GitHub all at once, following the
   cutover steps of the ecosystem's standard `meta-eigenomar` ST3. Each open
@@ -673,6 +673,8 @@ Each step is small and independent, and can be done between feature work.
 
 ## Log
 
+- 2026-12-06 · plan · MIG4's heading takes its size from the Project, s,
+  which the index already had.
 - 2026-11-28 · V11 · Added and done at the owner's request: on a phone's
   width the calendar's embed opens on Google's agenda instead of the month
   grid. `npm run check` and `npm run test:e2e` pass. Its merge to `main`
